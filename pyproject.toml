@@ -3,7 +3,7 @@ name = "spartanseats"
 version = "0.1.0"
 description = "Predict when SJSU class sections fill, from public schedule snapshots"
 requires-python = ">=3.11"
-dependencies = ["requests", "beautifulsoup4", "pandas", "scikit-learn"]
+dependencies = ["requests", "beautifulsoup4", "pandas", "scikit-learn", "joblib", "lifelines"]
 
 [project.optional-dependencies]
 dev = ["pytest", "ruff"]

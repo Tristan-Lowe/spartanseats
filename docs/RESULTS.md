@@ -55,5 +55,18 @@ Short gaps (B within 3 days of A), where the Archive happens to have them:
 Fall 2026 is close to exact. Spring 2026 runs up to ~10 points off (that term filled faster than
 earlier ones). The site tells students to read a percentage as roughly +/-10 points.
 
-Not yet measured: error in days for predicted fill dates, and short horizons in the first week
-of registration. Both need the 4-hourly live snapshots.
+## Live test on spring 2027 (2026-11-28)
+
+Predicted from the Nov 19 snapshot (day 24 of registration, 3,991 open sections) and scored
+against snapshots through Nov 28. The scoring script is not in this repo.
+
+| Measure | Result |
+|---|---|
+| 7-day window | 123 filled, AUC 0.966, Brier 0.019 |
+| 3-day window | AUC 0.970 |
+| Fill dates within 2 days | 24% of the 112 filled sections with a predicted date |
+| Median error in days | 9, mostly predicted later than reality |
+
+Part of the date error comes from the model's coarse 7/10/14/21-day grid.
+
+Not yet measured: short horizons in the first week of registration.
